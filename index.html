@@ -163,9 +163,8 @@
     .hero__names { font-family: var(--display); color: var(--maroon); font-size: clamp(3rem,12vw,6rem); margin: 10px 0 0; }
     .hero__names .l-en { font-family: var(--serif); font-weight: 600; }
     .hero__amp { display: block; font-family: var(--script); font-size: .44em; color: var(--marigold); line-height: .7; }
-    .hero__scene { display: block; width: min(92%, 540px); margin: 10px auto 0;
-      -webkit-mask: radial-gradient(ellipse 50% 56% at 50% 47%, #000 70%, transparent 100%);
-      mask: radial-gradient(ellipse 50% 56% at 50% 47%, #000 70%, transparent 100%); }
+    .hero__scene { display: block; margin: 12px auto 0; width: auto; max-width: min(86%, 400px); max-height: 380px;
+      filter: drop-shadow(0 22px 32px rgba(120,40,40,.18)); }
     .hero__sub { font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem,3.4vw,1.7rem); color: var(--rose-deep); margin-top: 2px; }
     .hero__date { font-size: clamp(1.05rem,2.6vw,1.3rem); color: var(--ink); margin-top: 10px; }
     .hero__place { color: var(--muted); }
@@ -209,15 +208,9 @@
     .rites { display: grid; gap: clamp(30px,5vw,56px); margin-top: 44px; }
     .rite { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(18px,4vw,46px); }
     .rite:nth-child(even) .rite__art { order: 2; }
-    .rite__art { position: relative; }
-    .rite__art img { display: block; width: 100%; height: auto;
-      -webkit-mask: radial-gradient(ellipse 50% 54% at 50% 47%, #000 70%, transparent 100%);
-      mask: radial-gradient(ellipse 50% 54% at 50% 47%, #000 70%, transparent 100%); }
-    .rite__art--motif { display: grid; place-items: center; padding: 6% 8%; }
-    .rite__art--motif img { width: 76%; max-width: 300px; height: auto;
-      filter: drop-shadow(0 12px 22px rgba(120,40,40,.12)); -webkit-mask: none; mask: none; }
-    .rite__art--motif.flip img { transform: scaleX(-1); }
-    .rite__art--motif.lamp img { width: 46%; max-width: 170px; }
+    .rite__art { position: relative; display: grid; place-items: center; }
+    .rite__art img { display: block; width: auto; max-width: 100%; max-height: 440px; height: auto;
+      filter: drop-shadow(0 20px 26px rgba(120,40,40,.16)); }
     .rite__day { font-family: var(--serif); font-style: italic; color: var(--rose-deep); font-size: 1.1rem; }
     .rite__name { font-family: var(--display); color: var(--maroon); font-size: clamp(1.6rem,4vw,2.3rem); margin: 2px 0 6px; }
     .rite__time { color: var(--ink); } .rite__time .muted { color: var(--muted); display: block; font-size: .92rem; }
@@ -565,7 +558,7 @@
           <span class="l-en">Sakshi<span class="hero__amp">&amp;</span>Harsh</span>
           <span class="l-hi">साक्षी<span class="hero__amp">संग</span>हर्ष</span>
         </h1>
-        <img class="hero__scene" src="assets/events/wedding.png" alt="Sakshi and Harsh beneath the wedding mandap">
+        <img class="hero__scene" src="assets/events/couple-hero.png" alt="Sakshi and Harsh">
         <p class="hero__sub"><span class="l-en">Parinay Bandhan — a sacred union</span><span class="l-hi">परिणय बंधन</span></p>
         <p class="hero__date"><span class="l-en">Tuesday · 19 January 2027</span><span class="l-hi">मंगलवार · 19 जनवरी 2027</span></p>
         <p class="hero__place"><span class="l-en">Mahavir Bagh · Indore, Madhya Pradesh</span><span class="l-hi">महावीर बाग · इंदौर, मध्य प्रदेश</span></p>
@@ -637,16 +630,7 @@
 
         <div class="rites">
           <article class="rite reveal">
-            <div class="rite__art"><img src="assets/events/bride.png" alt="Sakshi at the Mataji Pujan"></div>
-            <div class="rite__text">
-              <p class="rite__day"><span class="l-en">Sunday · 17 January</span><span class="l-hi">रविवार · 17 जनवरी</span></p>
-              <h3 class="rite__name"><span class="l-en">Mataji Pujan</span><span class="l-hi">श्री माताजी पूजन</span></h3>
-              <p class="rite__time"><span class="l-en">10:00 AM <span class="muted">At the family residence</span></span><span class="l-hi">प्रातः 10 बजे <span class="muted">निज निवास पर</span></span></p>
-            </div>
-          </article>
-
-          <article class="rite reveal">
-            <div class="rite__art rite__art--motif lamp"><img src="assets/diya.svg" alt=""></div>
+            <div class="rite__art"><img src="assets/events/ganesh.png" alt="Sakshi and Harsh at the Ganesh Pujan"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Ganesh Pujan</span><span class="l-hi">श्री गणेश पूजन</span></h3>
@@ -664,7 +648,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art rite__art--motif"><img src="assets/floral-corner.svg" alt=""></div>
+            <div class="rite__art"><img src="assets/events/tilak.png" alt="Sakshi and Harsh at the Tilak"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Tilak</span><span class="l-hi">तिलक चढ़ी</span></h3>
@@ -673,7 +657,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art rite__art--motif flip"><img src="assets/floral-corner.svg" alt=""></div>
+            <div class="rite__art"><img src="assets/events/mayra.png" alt="Sakshi and Harsh at the Mayra"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Mayra</span><span class="l-hi">मायरा</span></h3>
@@ -682,7 +666,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art"><img src="assets/events/sangeet.png" alt="The couple dancing at the DJ night"></div>
+            <div class="rite__art"><img src="assets/events/dj.png" alt="Sakshi and Harsh at the DJ night"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">DJ Night</span><span class="l-hi">डीजे नाईट</span></h3>
@@ -691,7 +675,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art rite__art--motif"><img src="assets/floral-corner.svg" alt=""></div>
+            <div class="rite__art"><img src="assets/events/baraat.png" alt="Sakshi and Harsh at the Baraat welcome"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Tuesday · 19 January</span><span class="l-hi">मंगलवार · 19 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Baraat Welcome</span><span class="l-hi">बारात स्वागत</span></h3>
@@ -709,7 +693,7 @@
           </article>
 
           <article class="rite rite--star reveal">
-            <div class="rite__art"><img src="assets/events/sangeet.png" alt="Ashirvad ceremony and feast"></div>
+            <div class="rite__art"><img src="assets/events/ashirvad.png" alt="Sakshi and Harsh at the blessings and feast"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Tuesday · 19 January</span><span class="l-hi">मंगलवार · 19 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Blessings &amp; Feast</span><span class="l-hi">आशीर्वाद एवं स्वरुचि भोज</span></h3>

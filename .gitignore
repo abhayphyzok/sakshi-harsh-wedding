@@ -3,6 +3,14 @@ WhatsApp Image*.jpeg
 WhatsApp Image*.jpg
 *.psd
 
+# Raw background-removed uploads — the cropped clean-named copies are committed instead
+assets/events/*-removebg-preview*.png
+assets/events/download.png
+
+# Local preview / contact sheets
+_sheet*.html
+_preview.html
+
 # OS / editor cruft
 Thumbs.db
 .DS_Store
