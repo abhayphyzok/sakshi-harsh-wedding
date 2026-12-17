@@ -80,7 +80,7 @@
 
     .cover__caption {
       position: absolute; inset: 0; z-index: 6; display: grid; place-content: center;
-      text-align: center; padding: 20px; transition: opacity .55s ease; pointer-events: none;
+      text-align: center; padding: 20px 20px 170px; transition: opacity .55s ease; pointer-events: none;
     }
     .cover__emblem { width: 72px; height: 72px; margin: 0 auto 10px; color: var(--gold); opacity: .85; }
     .cover__kicker { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--rose-deep); letter-spacing: .04em; }
@@ -90,35 +90,33 @@
     .cover__meta { color: var(--muted); font-size: 1rem; }
     .cover__invoke { margin-top: 10px; font-family: var(--display); color: var(--gold); font-size: 1.05rem; }
 
-    /* ribbon + seal */
-    .ribbon {
-      position: absolute; left: 50%; top: 0; z-index: 8; height: 100%; width: 64px;
-      transform: translateX(-50%); border: 0; padding: 0; cursor: pointer; background: transparent;
+    /* wax seal + ribbon tails */
+    .seal-wrap {
+      position: absolute; left: 50%; bottom: 7%; z-index: 8; transform: translateX(-50%);
+      display: grid; justify-items: center; gap: 60px; border: 0; padding: 0; cursor: pointer; background: transparent;
       transition: transform 1s cubic-bezier(.6,0,.3,1), opacity .9s ease;
     }
-    .ribbon__band { position: absolute; inset: 0; width: 44px; left: 10px;
-      background: linear-gradient(90deg, #8c2436, #c0384a 45%, #8c2436); box-shadow: 0 0 22px rgba(0,0,0,.35);
+    .seal-wrap .tails { position: absolute; top: 36px; display: flex; gap: 7px; z-index: 1; }
+    .seal-wrap .tails i { display: block; width: 24px; height: 104px;
+      background: linear-gradient(90deg, #86233a, #c43c4d 50%, #86233a);
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%); box-shadow: 0 8px 16px rgba(0,0,0,.28); }
+    .seal-wrap .tails i:first-child { transform: rotate(10deg); transform-origin: top center; }
+    .seal-wrap .tails i:last-child { transform: rotate(-10deg); transform-origin: top center; }
+    .seal {
+      position: relative; z-index: 2; width: 88px; height: 88px; display: grid; place-items: center; border-radius: 50%;
+      background: radial-gradient(circle at 38% 30%, #bb4b40, #7e1f27 72%);
+      border: 3px solid var(--gold-l); box-shadow: 0 12px 28px rgba(0,0,0,.4), inset 0 2px 6px rgba(255,255,255,.3);
+      animation: seal-pulse 2.6s ease-in-out infinite;
     }
-    .ribbon__band::before, .ribbon__band::after { content: ""; position: absolute; left: 6px; right: 6px; height: 100%;
-      background: repeating-linear-gradient(0deg, transparent 0 16px, rgba(230,193,112,.5) 16px 18px); }
-    .ribbon__seal {
-      position: absolute; top: 46%; left: 50%; transform: translate(-50%,-50%);
-      width: 92px; height: 92px; display: grid; place-items: center; border-radius: 50%;
-      color: #fff2d6; background: radial-gradient(circle at 38% 32%, #b84a3e, #7e1f27 70%);
-      border: 3px solid var(--gold-l); box-shadow: 0 10px 26px rgba(0,0,0,.4), inset 0 2px 6px rgba(255,255,255,.3);
-      font-family: var(--display); font-size: 2rem; animation: seal-pulse 2.6s ease-in-out infinite;
-    }
-    .ribbon__hint {
-      position: absolute; top: calc(46% + 70px); left: 50%; transform: translateX(-50%); white-space: nowrap;
-      color: #f6e2c2; font-size: .82rem; letter-spacing: .08em; text-shadow: 0 1px 4px rgba(0,0,0,.5);
-      animation: bob 1.8s ease-in-out infinite;
-    }
-    .ribbon__hint::before { content: "↑ "; }
+    .seal img { width: 54px; height: 54px; }
+    .hint { position: relative; z-index: 2; color: #8a2436; font-size: .86rem; letter-spacing: .05em; font-weight: 600;
+      animation: bob 1.8s ease-in-out infinite; }
+    .hint::before { content: "↑ "; }
 
     .cover.open .cover__door--l { transform: rotateY(-118deg); opacity: .15; }
     .cover.open .cover__door--r { transform: rotateY(118deg); opacity: .15; }
     .cover.open .cover__caption { opacity: 0; }
-    .cover.open .ribbon { transform: translate(-50%, 125vh) rotate(7deg); opacity: 0; }
+    .cover.open .seal-wrap { transform: translate(-50%, 48vh); opacity: 0; }
     .cover.gone { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .5s ease .5s, visibility 0s .95s; }
 
     /* ============ shared ============ */
@@ -165,7 +163,9 @@
     .hero__names { font-family: var(--display); color: var(--maroon); font-size: clamp(3rem,12vw,6rem); margin: 10px 0 0; }
     .hero__names .l-en { font-family: var(--serif); font-weight: 600; }
     .hero__amp { display: block; font-family: var(--script); font-size: .44em; color: var(--marigold); line-height: .7; }
-    .hero__scene { display: block; width: min(92%, 640px); margin: 6px auto 0; }
+    .hero__scene { display: block; width: min(92%, 540px); margin: 10px auto 0;
+      -webkit-mask: radial-gradient(ellipse 50% 56% at 50% 47%, #000 70%, transparent 100%);
+      mask: radial-gradient(ellipse 50% 56% at 50% 47%, #000 70%, transparent 100%); }
     .hero__sub { font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem,3.4vw,1.7rem); color: var(--rose-deep); margin-top: 2px; }
     .hero__date { font-size: clamp(1.05rem,2.6vw,1.3rem); color: var(--ink); margin-top: 10px; }
     .hero__place { color: var(--muted); }
@@ -210,7 +210,14 @@
     .rite { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(18px,4vw,46px); }
     .rite:nth-child(even) .rite__art { order: 2; }
     .rite__art { position: relative; }
-    .rite__art svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 16px 26px rgba(90,22,32,.14)); }
+    .rite__art img { display: block; width: 100%; height: auto;
+      -webkit-mask: radial-gradient(ellipse 50% 54% at 50% 47%, #000 70%, transparent 100%);
+      mask: radial-gradient(ellipse 50% 54% at 50% 47%, #000 70%, transparent 100%); }
+    .rite__art--motif { display: grid; place-items: center; padding: 6% 8%; }
+    .rite__art--motif img { width: 76%; max-width: 300px; height: auto;
+      filter: drop-shadow(0 12px 22px rgba(120,40,40,.12)); -webkit-mask: none; mask: none; }
+    .rite__art--motif.flip img { transform: scaleX(-1); }
+    .rite__art--motif.lamp img { width: 46%; max-width: 170px; }
     .rite__day { font-family: var(--serif); font-style: italic; color: var(--rose-deep); font-size: 1.1rem; }
     .rite__name { font-family: var(--display); color: var(--maroon); font-size: clamp(1.6rem,4vw,2.3rem); margin: 2px 0 6px; }
     .rite__time { color: var(--ink); } .rite__time .muted { color: var(--muted); display: block; font-size: .92rem; }
@@ -519,13 +526,12 @@
         <span class="l-hi">साक्षी<span class="cover__amp">संग</span>हर्ष</span>
       </h1>
       <p class="cover__meta"><span class="l-en">Tuesday · 19 January 2027 · Indore</span><span class="l-hi">मंगलवार · 19 जनवरी 2027 · इंदौर</span></p>
-      <p class="cover__invoke"><span class="l-en">॥ With the blessings of Lord Mahāvīra ॥</span><span class="l-hi">॥ श्री महावीराय नमः ॥</span></p>
     </div>
 
-    <button class="ribbon" id="ribbon" type="button" aria-label="Pull the ribbon to open the invitation">
-      <span class="ribbon__band"></span>
-      <span class="ribbon__seal">॥</span>
-      <span class="ribbon__hint"><span class="l-en">Pull the ribbon to open</span><span class="l-hi">रिबन खींचकर खोलें</span></span>
+    <button class="seal-wrap" id="ribbon" type="button" aria-label="Open the invitation">
+      <span class="tails" aria-hidden="true"><i></i><i></i></span>
+      <span class="seal"><img src="assets/jain-emblem.svg" alt=""></span>
+      <span class="hint"><span class="l-en">Pull the ribbon to open</span><span class="l-hi">रिबन खींचकर खोलें</span></span>
     </button>
   </div>
 
@@ -559,7 +565,7 @@
           <span class="l-en">Sakshi<span class="hero__amp">&amp;</span>Harsh</span>
           <span class="l-hi">साक्षी<span class="hero__amp">संग</span>हर्ष</span>
         </h1>
-        <svg class="hero__scene" viewBox="0 0 340 280" role="img" aria-label="The couple beneath a floral mandap"><use href="#sc-wedding"/></svg>
+        <img class="hero__scene" src="assets/events/wedding.png" alt="Sakshi and Harsh beneath the wedding mandap">
         <p class="hero__sub"><span class="l-en">Parinay Bandhan — a sacred union</span><span class="l-hi">परिणय बंधन</span></p>
         <p class="hero__date"><span class="l-en">Tuesday · 19 January 2027</span><span class="l-hi">मंगलवार · 19 जनवरी 2027</span></p>
         <p class="hero__place"><span class="l-en">Mahavir Bagh · Indore, Madhya Pradesh</span><span class="l-hi">महावीर बाग · इंदौर, मध्य प्रदेश</span></p>
@@ -631,7 +637,7 @@
 
         <div class="rites">
           <article class="rite reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 260" role="img" aria-label="Sakshi at the Mataji Pujan with a kalash and lamp"><use href="#sc-mataji"/></svg></div>
+            <div class="rite__art"><img src="assets/events/bride.png" alt="Sakshi at the Mataji Pujan"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Sunday · 17 January</span><span class="l-hi">रविवार · 17 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Mataji Pujan</span><span class="l-hi">श्री माताजी पूजन</span></h3>
@@ -640,7 +646,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 260" role="img" aria-label="The couple at the Ganesh Pujan"><use href="#sc-ganesh"/></svg></div>
+            <div class="rite__art rite__art--motif lamp"><img src="assets/diya.svg" alt=""></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Ganesh Pujan</span><span class="l-hi">श्री गणेश पूजन</span></h3>
@@ -649,7 +655,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 260" role="img" aria-label="Haldi ceremony of the couple"><use href="#sc-haldi"/></svg></div>
+            <div class="rite__art"><img src="assets/events/haldi.png" alt="Haldi ceremony of the couple"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Haldi</span><span class="l-hi">हल्दी</span></h3>
@@ -658,7 +664,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 260" role="img" aria-label="Tilak ceremony"><use href="#sc-tilak"/></svg></div>
+            <div class="rite__art rite__art--motif"><img src="assets/floral-corner.svg" alt=""></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Tilak</span><span class="l-hi">तिलक चढ़ी</span></h3>
@@ -667,7 +673,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 260" role="img" aria-label="Mayra ceremony with gifts"><use href="#sc-mayra"/></svg></div>
+            <div class="rite__art rite__art--motif flip"><img src="assets/floral-corner.svg" alt=""></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Mayra</span><span class="l-hi">मायरा</span></h3>
@@ -676,7 +682,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 260" role="img" aria-label="The couple dancing at the DJ night"><use href="#sc-dj"/></svg></div>
+            <div class="rite__art"><img src="assets/events/sangeet.png" alt="The couple dancing at the DJ night"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">DJ Night</span><span class="l-hi">डीजे नाईट</span></h3>
@@ -685,7 +691,7 @@
           </article>
 
           <article class="rite reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 260" role="img" aria-label="Baraat — the groom's procession with a dhol"><use href="#sc-baraat"/></svg></div>
+            <div class="rite__art rite__art--motif"><img src="assets/floral-corner.svg" alt=""></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Tuesday · 19 January</span><span class="l-hi">मंगलवार · 19 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Baraat Welcome</span><span class="l-hi">बारात स्वागत</span></h3>
@@ -694,7 +700,7 @@
           </article>
 
           <article class="rite rite--star reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 280" role="img" aria-label="The wedding — the couple beneath the mandap"><use href="#sc-wedding"/></svg></div>
+            <div class="rite__art"><img src="assets/events/wedding.png" alt="The wedding — the couple beneath the mandap"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Tuesday · 19 January</span><span class="l-hi">मंगलवार · 19 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Paanigrahan Sanskar</span><span class="l-hi">पाणिग्रहण संस्कार</span></h3>
@@ -703,7 +709,7 @@
           </article>
 
           <article class="rite rite--star reveal">
-            <div class="rite__art"><svg viewBox="0 0 340 260" role="img" aria-label="Ashirvad ceremony and feast"><use href="#sc-ashirvad"/></svg></div>
+            <div class="rite__art"><img src="assets/events/sangeet.png" alt="Ashirvad ceremony and feast"></div>
             <div class="rite__text">
               <p class="rite__day"><span class="l-en">Tuesday · 19 January</span><span class="l-hi">मंगलवार · 19 जनवरी</span></p>
               <h3 class="rite__name"><span class="l-en">Blessings &amp; Feast</span><span class="l-hi">आशीर्वाद एवं स्वरुचि भोज</span></h3>
