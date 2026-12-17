@@ -8,8 +8,7 @@ assets/events/*-removebg-preview*.png
 assets/events/download.png
 
 # Local preview / contact sheets
-_sheet*.html
-_preview.html
+_*.html
 
 # OS / editor cruft
 Thumbs.db

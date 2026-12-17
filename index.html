@@ -251,14 +251,16 @@
     .diya-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker 2.2s ease-in-out infinite alternate; }
 
     @keyframes seal-pulse { 50% { box-shadow: 0 10px 26px rgba(0,0,0,.4), 0 0 0 10px rgba(217,184,119,.18), inset 0 2px 6px rgba(255,255,255,.3); } }
-    @keyframes bob { 50% { transform: translateX(-50%) translateY(6px); } }
+    @keyframes bob { 50% { transform: translateY(5px); } }
     @keyframes flicker { 0%{ transform: scale(1) rotate(-2deg);} 100%{ transform: scale(1.07) rotate(2deg);} }
 
     @media (max-width: 760px) {
-      .rite { grid-template-columns: 1fr; gap: 10px; text-align: center; }
-      .rite:nth-child(even) .rite__art { order: 0; }
-      .rite__art { max-width: 420px; margin: 0 auto; }
-      .rite__text { max-width: none; }
+      .rites { gap: 0; }
+      .rite { grid-template-columns: 1fr; gap: 6px; text-align: center; padding: 26px 0; }
+      .rite + .rite { border-top: 1px solid rgba(184,138,62,.28); }
+      .rite__text { order: 0; max-width: none; }
+      .rite__art { order: 1; max-width: 330px; margin: 4px auto 0; }
+      .rite:nth-child(even) .rite__art { order: 1; }
       .cover__door--l .fc.b, .cover__door--r .fc.b { display: none; }
     }
     @media (prefers-reduced-motion: reduce) {
