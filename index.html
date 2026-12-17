@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="hi" data-lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5a1823">
+  <meta name="description" content="Wedding invitation of Sakshi & Harsh — Tuesday, 19 January 2027 at Mahavir Bagh, Indore. साक्षी संग हर्ष के परिणय बंधन में सादर आमंत्रण।">
+  <meta property="og:title" content="Sakshi & Harsh — Wedding Invitation · साक्षी संग हर्ष">
+  <meta property="og:description" content="19 January 2027 · Mahavir Bagh, Indore. You are warmly invited to bless the couple.">
+  <meta property="og:type" content="website">
+  <title>Sakshi &amp; Harsh — Wedding Invitation · साक्षी संग हर्ष</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Mukta:wght@300;400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: light;
+      --wine: #5a1823;
+      --wine-deep: #3d0f18;
+      --ink: #2b1217;
+      --gold: #b88a3e;
+      --gold-light: #e6c170;
+      --gold-soft: #d9b877;
+      --saffron: #e08a2b;
+      --paper: #fbf4e6;
+      --paper-2: #f5ead3;
+      --card: #fffbf2;
+      --muted: #846b58;
+
+      --display: "Rozha One", "Mukta", serif;
+      --script: "Cormorant Garamond", "Rozha One", serif;
+      --body: "Mukta", "Segoe UI", system-ui, sans-serif;
+
+      --frame: 0 24px 64px rgba(61, 15, 24, .16);
+      --maxw: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(184,138,62,.08), transparent 32%),
+        radial-gradient(circle at 88% 82%, rgba(184,138,62,.08), transparent 34%);
+      font-family: var(--body);
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    img, svg { max-width: 100%; }
+    h1, h2, h3 { margin: 0; font-weight: 400; line-height: 1.18; }
+
+    /* language toggle visibility */
+    [data-lang="en"] .l-hi { display: none !important; }
+    [data-lang="hi"] .l-en { display: none !important; }
+    [lang="hi"], .deva { font-family: var(--body); }
+
+    /* ---------- top bar ---------- */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px;
+      padding: 11px clamp(16px, 4vw, 54px);
+      color: var(--paper);
+      background: rgba(61, 15, 24, .94);
+      border-bottom: 1px solid rgba(230, 193, 112, .32);
+      backdrop-filter: blur(10px);
+    }
+    .brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; white-space: nowrap; }
+    .brand b { font-family: var(--display); font-weight: 400; font-size: 1.12rem; color: var(--gold-light); letter-spacing: .01em; }
+    .brand span { font-size: .74rem; letter-spacing: .26em; text-transform: uppercase; color: rgba(251,244,230,.6); }
+    .nav { display: flex; align-items: center; gap: clamp(14px, 2.2vw, 30px); font-size: .82rem; letter-spacing: .04em; }
+    .nav a { text-decoration: none; opacity: .82; transition: opacity .2s, color .2s; }
+    .nav a:hover, .nav a:focus-visible { opacity: 1; color: var(--gold-light); }
+    .lang-toggle {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 15px; cursor: pointer;
+      color: var(--wine-deep); background: var(--gold-light);
+      border: 1px solid var(--gold-light); border-radius: 999px;
+      font-family: var(--body); font-size: .8rem; font-weight: 600; letter-spacing: .02em;
+      transition: transform .18s, box-shadow .18s;
+    }
+    .lang-toggle:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,0,0,.25); }
+    .lang-toggle svg { width: 15px; height: 15px; }
+    @media (max-width: 720px) { .nav .nav-link { display: none; } }
+
+    /* ---------- shared bits ---------- */
+    .wrap { width: min(100%, var(--maxw)); margin-inline: auto; padding-inline: clamp(18px, 5vw, 40px); }
+    .section { padding-block: clamp(58px, 9vw, 104px); }
+    .eyebrow {
+      font-family: var(--display); font-size: clamp(1.25rem, 3.4vw, 1.7rem);
+      color: var(--gold); text-align: center; letter-spacing: .02em;
+    }
+    .sec-title {
+      font-family: var(--display); color: var(--wine);
+      font-size: clamp(2rem, 5.4vw, 3.3rem); text-align: center; margin-top: 6px;
+    }
+    .sec-sub { max-width: 60ch; margin: 14px auto 0; text-align: center; color: var(--muted); font-size: 1.02rem; }
+    .divider { display: block; width: 240px; max-width: 70%; height: auto; margin: 22px auto 0; color: var(--gold); }
+    .divider--light { color: var(--gold-light); }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px; min-height: 48px;
+      padding: 11px 24px; cursor: pointer; text-decoration: none;
+      font-family: var(--body); font-size: .92rem; font-weight: 600; letter-spacing: .02em;
+      color: var(--wine-deep); background: linear-gradient(180deg, var(--gold-light), var(--gold-soft));
+      border: 1px solid var(--gold-light); border-radius: 999px;
+      transition: transform .2s, box-shadow .2s, background .2s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(61,15,24,.26); }
+    .btn--ghost { color: var(--paper); background: transparent; border-color: rgba(230,193,112,.6); }
+    .btn--ghost:hover { color: var(--wine-deep); background: var(--gold-light); }
+    .btn--wine { color: var(--paper); background: var(--wine); border-color: var(--wine); }
+    .btn--wine:hover { background: var(--wine-deep); }
+
+    /* framed ornamental card */
+    .framed { position: relative; background: var(--card); border: 1px solid var(--gold-soft); box-shadow: var(--frame); }
+    .framed::before { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(184,138,62,.34); pointer-events: none; }
+    .framed .corner { position: absolute; width: 56px; height: 56px; color: var(--gold); pointer-events: none; opacity: .9; }
+    .framed .corner.tl { top: 6px; left: 6px; }
+    .framed .corner.tr { top: 6px; right: 6px; transform: scaleX(-1); }
+    .framed .corner.bl { bottom: 6px; left: 6px; transform: scaleY(-1); }
+    .framed .corner.br { bottom: 6px; right: 6px; transform: scale(-1); }
+
+    /* ---------- HERO ---------- */
+    .hero { position: relative; min-height: 100svh; display: grid; overflow: hidden; isolation: isolate; color: var(--paper); }
+    .hero__scene { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+    .hero__veil {
+      position: absolute; inset: 0; z-index: -1;
+      background:
+        radial-gradient(ellipse at 50% 34%, rgba(90,24,35,.18), rgba(45,12,20,.74) 72%),
+        linear-gradient(180deg, rgba(45,12,20,.62), rgba(45,12,20,.30) 36%, rgba(45,12,20,.78));
+    }
+    .toran { position: absolute; top: 0; left: 0; right: 0; height: 74px; z-index: 2;
+      background-image: url("assets/toran.svg"); background-repeat: repeat-x; background-size: 96px auto;
+      animation: toran-sway 6s ease-in-out infinite alternate; transform-origin: top center; }
+    .hero__inner { position: relative; z-index: 3; place-self: center; width: min(100%, 760px); padding: 92px clamp(20px,5vw,40px) 72px; text-align: center; }
+    .hero__emblem { width: 94px; height: 94px; margin: 0 auto 18px; color: var(--gold-light); opacity: .92; animation: emblem-in 1.1s .1s both; }
+    .hero__invoke { font-family: var(--display); font-size: clamp(1.05rem,3.2vw,1.45rem); color: var(--gold-light); letter-spacing: .02em; animation: rise .8s both; }
+    .hero__guru { margin: 4px 0 0; font-size: .82rem; letter-spacing: .22em; text-transform: uppercase; color: rgba(251,244,230,.72); animation: rise .8s .08s both; }
+    .hero__names {
+      margin: 18px 0 4px; font-weight: 400; color: #fff6e3;
+      font-size: clamp(3rem, 13vw, 6.4rem);
+      text-shadow: 0 6px 40px rgba(0,0,0,.4);
+      animation: rise 1s .18s both;
+    }
+    .hero__names .l-en { font-family: var(--script); font-weight: 500; letter-spacing: .01em; }
+    .hero__names .l-hi { font-family: var(--display); }
+    .hero__names i { font-style: normal; display: block; font-size: .32em; color: var(--gold-light); margin: 2px 0; letter-spacing: .08em; }
+    .hero__sub { font-family: var(--display); font-size: clamp(1.15rem, 3.6vw, 1.7rem); color: var(--gold-light); animation: rise 1s .26s both; }
+    .hero__meta { margin-top: 20px; display: grid; gap: 4px; animation: rise 1s .34s both; }
+    .hero__date { font-size: clamp(1.1rem, 3vw, 1.4rem); color: #fbeede; }
+    .hero__place { font-size: .98rem; color: #ecd6bc; }
+    .hero__actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; animation: rise 1s .42s both; }
+    .hero__cue { position: absolute; left: 50%; bottom: 20px; z-index: 3; transform: translateX(-50%); color: var(--gold-light); font-size: .78rem; letter-spacing: .14em; text-decoration: none; animation: bob 1.8s ease-in-out infinite; }
+    .petal { position: absolute; top: -6%; z-index: 1; color: rgba(240,200,140,.7); pointer-events: none; animation: fall var(--d) linear var(--delay) infinite; }
+
+    /* ---------- shloka band ---------- */
+    .shloka { position: relative; overflow: hidden; color: var(--paper);
+      background: radial-gradient(ellipse at 50% 0%, #7a2436, transparent 60%), linear-gradient(160deg, var(--wine-deep), var(--wine)); }
+    .shloka .wrap { text-align: center; }
+    .shloka__diyas { display: flex; justify-content: center; gap: clamp(20px,6vw,70px); margin-bottom: 8px; }
+    .shloka__diyas img { width: clamp(42px, 9vw, 64px); height: auto; }
+    .shloka__diyas img:nth-child(2) { align-self: flex-start; }
+    .shloka p.verse { font-family: var(--display); font-size: clamp(1.3rem, 3.8vw, 2rem); line-height: 1.7; color: #fff3da; }
+    .shloka p.gloss { max-width: 56ch; margin: 14px auto 0; color: #e9ceb0; font-style: italic; }
+
+    /* ---------- invitation / parichay ---------- */
+    .parichay { background: linear-gradient(180deg, var(--paper), var(--paper-2)); }
+    .letter { max-width: 760px; margin: 0 auto; padding: clamp(30px, 6vw, 60px) clamp(22px, 5vw, 56px); text-align: center; }
+    .letter .lead { font-family: var(--script); font-size: clamp(1.18rem, 3vw, 1.55rem); line-height: 1.8; color: var(--wine); }
+    .letter .lead.deva { font-family: var(--body); font-weight: 400; }
+    .couple { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: clamp(10px,3vw,28px); margin: 34px 0 10px; }
+    .person { text-align: center; }
+    .person__hon { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+    .person__name { font-family: var(--display); font-size: clamp(1.7rem, 5.5vw, 2.7rem); color: var(--wine); line-height: 1.1; margin-top: 2px; }
+    .person__name .l-en { font-family: var(--script); font-weight: 600; }
+    .person__lineage { margin-top: 10px; font-size: .9rem; color: var(--muted); line-height: 1.55; }
+    .couple__join { display: grid; place-items: center; width: clamp(48px,11vw,72px); height: clamp(48px,11vw,72px); border-radius: 50%;
+      color: var(--gold); border: 1px solid var(--gold-soft); background: #fff; font-family: var(--display); font-size: clamp(1rem,3vw,1.3rem); box-shadow: 0 6px 18px rgba(61,15,24,.1); }
+    .letter .close { margin-top: 24px; color: var(--ink); font-size: 1.02rem; }
+
+    /* ---------- countdown ---------- */
+    .countdown { color: var(--paper); background: var(--wine); }
+    .countdown .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: clamp(16px, 5vw, 48px); text-align: center; }
+    .countdown__label { font-family: var(--display); font-size: 1.15rem; color: var(--gold-light); max-width: 16ch; }
+    .cd-grid { display: flex; gap: clamp(14px, 4vw, 34px); }
+    .cd-item { min-width: 58px; }
+    .cd-num { display: block; font-family: var(--display); font-size: clamp(1.9rem, 5vw, 2.8rem); color: #fff4dc; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .cd-unit { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: #e7d2bb; }
+
+    /* ---------- schedule timeline ---------- */
+    .schedule { background: var(--paper); }
+    .timeline { position: relative; max-width: 940px; margin: 40px auto 0; }
+    .timeline::before { content: ""; position: absolute; top: 8px; bottom: 8px; left: 50%; width: 2px; transform: translateX(-50%);
+      background: linear-gradient(var(--gold-soft), var(--gold), var(--gold-soft)); }
+    .day { position: relative; text-align: center; margin: 6px 0 22px; }
+    .day span { display: inline-block; position: relative; z-index: 2; padding: 7px 22px; font-family: var(--display); font-size: 1.1rem;
+      color: var(--paper); background: var(--wine); border: 1px solid var(--gold-soft); border-radius: 999px; }
+    .tl-item { position: relative; width: 50%; padding: 0 38px 26px; }
+    .tl-item:nth-child(odd) { left: 0; text-align: right; }
+    .tl-item:nth-child(even) { left: 50%; text-align: left; }
+    .tl-item::after { content: ""; position: absolute; top: 20px; width: 15px; height: 15px; border-radius: 50%;
+      background: var(--card); border: 3px solid var(--gold); box-shadow: 0 0 0 4px rgba(184,138,62,.18); }
+    .tl-item:nth-child(odd)::after { right: -8px; }
+    .tl-item:nth-child(even)::after { left: -8px; }
+    .ev { display: inline-flex; flex-direction: column; gap: 3px; padding: 16px 20px; text-align: inherit;
+      background: var(--card); border: 1px solid var(--gold-soft); border-radius: 12px; box-shadow: 0 8px 22px rgba(61,15,24,.07); transition: transform .25s, box-shadow .25s; }
+    .tl-item:nth-child(odd) .ev { align-items: flex-end; }
+    .ev:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(61,15,24,.13); }
+    .ev__icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #fff3d4, #f3dec2); margin-bottom: 4px; }
+    .ev__icon img { width: 34px; height: 34px; object-fit: contain; }
+    .ev__name { font-family: var(--display); font-size: 1.2rem; color: var(--wine); }
+    .ev__time { font-size: .9rem; color: var(--muted); }
+    .ev--star { background: var(--wine); border-color: var(--wine); }
+    .ev--star .ev__name { color: var(--gold-light); }
+    .ev--star .ev__time { color: #f3e1cd; }
+    .ev--star .ev__icon { background: radial-gradient(circle at 50% 40%, #f7dcae, #e0b488); }
+    .venue-line { margin: 30px auto 0; text-align: center; color: var(--muted); }
+    .venue-line b { font-family: var(--display); font-size: 1.15rem; color: var(--wine); font-weight: 400; }
+
+    /* ---------- families / blessings ---------- */
+    .families { background: linear-gradient(170deg, var(--paper-2), var(--paper)); }
+    .bless-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 38px; }
+    .bless { padding: 24px 22px; background: var(--card); border: 1px solid #ecdcbc; border-top: 3px solid var(--gold); border-radius: 10px; box-shadow: 0 8px 22px rgba(61,15,24,.06); }
+    .bless--wide { grid-column: 1 / -1; }
+    .bless__cat { font-family: var(--display); font-size: 1.35rem; color: var(--wine); }
+    .bless__gloss { display: block; margin: 2px 0 12px; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+    .bless p { margin: 0; color: var(--ink); font-size: .96rem; line-height: 1.65; }
+    .bless p .muted { color: var(--muted); }
+    .quote { max-width: 60ch; margin: 42px auto 0; text-align: center; font-family: var(--script); font-size: clamp(1.25rem,3.2vw,1.6rem); font-style: italic; color: var(--wine); }
+    .quote.deva { font-family: var(--body); font-style: normal; }
+    .quote + .quote-by { text-align: center; margin-top: 8px; color: var(--muted); font-size: .9rem; }
+
+    /* ---------- venue ---------- */
+    .venue { color: var(--paper); background: radial-gradient(ellipse at 80% 12%, #8a3346, transparent 46%), linear-gradient(150deg, var(--wine-deep), var(--wine)); text-align: center; }
+    .venue .sec-title { color: #fff4dc; }
+    .venue__name { font-family: var(--display); font-size: clamp(1.6rem,5vw,2.4rem); color: var(--gold-light); margin-top: 8px; }
+    .venue__addr { color: #ecd6bc; margin-top: 4px; }
+    .venue__actions { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+
+    /* ---------- footer ---------- */
+    .footer { background: var(--wine-deep); color: #e7cfa8; text-align: center; padding: clamp(40px,7vw,64px) 20px; }
+    .footer .emblem { width: 60px; height: 60px; margin: 0 auto 14px; color: var(--gold-soft); opacity: .8; }
+    .footer h3 { font-family: var(--display); color: var(--gold-light); font-size: 1.5rem; }
+    .foot-block { margin-top: 20px; }
+    .foot-block .lab { font-family: var(--display); color: var(--gold-light); font-size: 1.05rem; }
+    .foot-block p { margin: 4px auto 0; max-width: 60ch; font-size: .92rem; color: #dcc4a0; }
+    .footer .fine { margin-top: 26px; font-size: .82rem; color: rgba(231,207,168,.6); }
+
+    /* ---------- reveal ---------- */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    :focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; border-radius: 4px; }
+
+    .diya-flame { animation: flicker 2.2s ease-in-out infinite alternate; }
+
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @keyframes emblem-in { from { opacity: 0; transform: translateY(14px) scale(.9); } to { opacity: 1; transform: none; } }
+    @keyframes bob { 50% { transform: translate(-50%, 7px); } }
+    @keyframes fall { to { transform: translate3d(40px, 112vh, 0) rotate(260deg); opacity: .2; } }
+    @keyframes toran-sway { from { transform: rotate(-.5deg); } to { transform: rotate(.5deg); } }
+    @keyframes flicker { 0% { transform: scale(1) rotate(-1.5deg); opacity: .95; } 100% { transform: scale(1.06) rotate(1.5deg); opacity: 1; } }
+
+    /* ---------- responsive ---------- */
+    @media (max-width: 760px) {
+      .timeline::before { left: 22px; }
+      .tl-item { width: 100%; left: 0 !important; padding: 0 0 22px 52px; text-align: left !important; }
+      .tl-item::after { left: 15px !important; right: auto !important; }
+      .tl-item:nth-child(odd) .ev { align-items: flex-start; }
+      .ev { display: flex; }
+      .day span { font-size: 1rem; }
+    }
+    @media (max-width: 480px) {
+      body { font-size: 16px; }
+      .couple { grid-template-columns: 1fr; gap: 16px; }
+      .couple__join { margin: 0 auto; }
+      .hero__inner { padding-top: 84px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+      .reveal { opacity: 1; transform: none; }
+      .petal { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <b><span class="l-en">Sakshi &amp; Harsh</span><span class="l-hi">साक्षी · हर्ष</span></b>
+      <span>19.01.2027</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-link" href="#invite"><span class="l-en">Invitation</span><span class="l-hi">आमंत्रण</span></a>
+      <a class="nav-link" href="#rituals"><span class="l-en">Rituals</span><span class="l-hi">कार्यक्रम</span></a>
+      <a class="nav-link" href="#families"><span class="l-en">Families</span><span class="l-hi">परिवार</span></a>
+      <a class="nav-link" href="#venue"><span class="l-en">Venue</span><span class="l-hi">स्थल</span></a>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5h12M9 3v2M11 5c0 5-4 9-8 9M5 9c0 3 3 6 7 7"/><path d="M14 20l4-10 4 10M15.5 17h5"/></svg>
+        <span class="l-en">हिन्दी</span><span class="l-hi">English</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-label="Wedding of Sakshi and Harsh">
+      <img class="hero__scene" src="wedding-setup.svg" alt="Illustrated wedding mandap at Mahavir Bagh with lamps and flowers">
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="toran" aria-hidden="true"></div>
+      <span class="petal" style="left:10%;--d:14s;--delay:-6s" aria-hidden="true">✦</span>
+      <span class="petal" style="left:28%;--d:17s;--delay:-11s" aria-hidden="true">❁</span>
+      <span class="petal" style="left:67%;--d:15s;--delay:-3s" aria-hidden="true">✧</span>
+      <span class="petal" style="left:85%;--d:19s;--delay:-9s" aria-hidden="true">✦</span>
+      <span class="petal" style="left:46%;--d:21s;--delay:-14s" aria-hidden="true">❁</span>
+
+      <div class="hero__inner">
+        <img class="hero__emblem" src="assets/jain-emblem.svg" alt="Jain Ahimsa emblem">
+        <p class="hero__invoke"><span class="l-en">॥ With the blessings of Lord Mahāvīra ॥</span><span class="l-hi">॥ श्री महावीराय नमः ॥</span></p>
+        <p class="hero__guru"><span class="l-en">Jai Guru Champak · Jai Guru Prakash</span><span class="l-hi">जय गुरू चम्पक · जय गुरू प्रकाश</span></p>
+        <h1 class="hero__names">
+          <span class="l-en">Sakshi <i>&amp;</i> Harsh</span>
+          <span class="l-hi">साक्षी <i>संग</i> हर्ष</span>
+        </h1>
+        <p class="hero__sub"><span class="l-en">Parinay Bandhan · A Sacred Union</span><span class="l-hi">परिणय बंधन</span></p>
+        <div class="hero__meta">
+          <p class="hero__date"><span class="l-en">Tuesday · 19 January 2027</span><span class="l-hi">मंगलवार · 19 जनवरी 2027</span></p>
+          <p class="hero__place"><span class="l-en">Mahavir Bagh · Indore, Madhya Pradesh</span><span class="l-hi">महावीर बाग · इंदौर, मध्य प्रदेश</span></p>
+        </div>
+        <div class="hero__actions">
+          <button class="btn" id="saveDate" type="button"><span class="l-en">Save the date</span><span class="l-hi">तारीख़ सेव करें</span></button>
+          <a class="btn btn--ghost" href="#rituals"><span class="l-en">View rituals</span><span class="l-hi">कार्यक्रम देखें</span></a>
+        </div>
+      </div>
+      <a class="hero__cue" href="#invite"><span class="l-en">Our invitation ↓</span><span class="l-hi">आमंत्रण ↓</span></a>
+    </section>
+
+    <!-- SHLOKA -->
+    <section class="section shloka" aria-label="Mangalacharan">
+      <div class="wrap">
+        <div class="shloka__diyas" aria-hidden="true">
+          <img src="assets/diya.svg" alt=""><img src="assets/diya.svg" alt=""><img src="assets/diya.svg" alt="">
+        </div>
+        <p class="verse deva">मंगलम भगवान वीरो, मंगलम गौतम प्रभुः।<br>मंगलम स्थूलिभद्राद्या, जैन धर्मोऽस्तु मंगलम्॥</p>
+        <p class="gloss"><span class="l-en">Auspicious is Lord Mahāvīra, auspicious is Gautam Swāmī; auspicious are the great sages — may the path of the Jinas be ever auspicious.</span><span class="l-hi">भगवान महावीर मंगलकारी हैं, गौतम स्वामी मंगलकारी हैं; स्थूलिभद्र आदि आचार्य मंगलकारी हैं — जैन धर्म सदा मंगलमय हो।</span></p>
+      </div>
+    </section>
+
+    <!-- INVITATION / PARICHAY -->
+    <section class="section parichay" id="invite">
+      <div class="wrap">
+        <p class="eyebrow"><span class="l-en">Sādar Āmantran</span><span class="l-hi">सादर आमंत्रण</span></p>
+        <h2 class="sec-title"><span class="l-en">You are warmly invited</span><span class="l-hi">आप सादर आमंत्रित हैं</span></h2>
+        <img class="divider" src="assets/divider.svg" alt="">
+
+        <div class="framed letter reveal">
+          <span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
+
+          <p class="lead l-en">Dear loved ones — an hour of joy has come to our home, and with it the longing to welcome you. With glad hearts and eager eyes, we await your presence in this time of happiness. Grace us, in person, with your blessings. The occasion is of our beloved daughter…</p>
+          <p class="lead deva l-hi">स्नेही स्वजन, हमारे घर आँगन में अवसर आया है आपके स्वागत का। हर्षित मन, उत्सुक नयन, आनन्द की इस बेला में आपका सानिध्य पाने का। इस मंगलमय अवसर पर अपने प्रत्यक्ष आशीर्वचनों से अलंकृत कर, हमें अनुग्रहित करें। प्रसंग है, हमारी लाड़ली…</p>
+
+          <div class="couple">
+            <div class="person">
+              <div class="person__hon"><span class="l-en">Āyushmati</span><span class="l-hi">आयुष्मति</span></div>
+              <div class="person__name"><span class="l-en">Sakshi</span><span class="l-hi">साक्षी</span></div>
+              <p class="person__lineage">
+                <span class="l-en">Granddaughter of Late Shri Manaklal ji &amp; Smt. Jwalabai Mogara<br>Daughter of Rajendra &amp; Smt. Sunita Mogara</span>
+                <span class="l-hi">सुपौत्री — स्व. श्री माणकलाल जी &amp; श्रीमती ज्वालाबाई मोगरा<br>सुपुत्री — राजेन्द्र &amp; सौ. सुनीता मोगरा</span>
+              </p>
+            </div>
+            <div class="couple__join"><span class="l-en">with</span><span class="l-hi">संग</span></div>
+            <div class="person">
+              <div class="person__hon"><span class="l-en">Āyushmān</span><span class="l-hi">आयुष्मान</span></div>
+              <div class="person__name"><span class="l-en">Harsh</span><span class="l-hi">हर्ष</span></div>
+              <p class="person__lineage">
+                <span class="l-en">Grandson of Late Shri Chandmal ji &amp; Smt. Dhuribai Kataria<br>Son of Shri Saubhagyamal ji &amp; Smt. Manju Kataria, Indore</span>
+                <span class="l-hi">सुपौत्र — स्व. श्री चांदमल जी &amp; श्रीमती धुरीबाई कटारिया<br>सुपुत्र — श्री सौभाग्यमल जी &amp; सौ. मंजु कटारिया, इन्दौर</span>
+              </p>
+            </div>
+          </div>
+
+          <p class="close"><span class="l-en">Please join this blessed union and shower the couple with your good wishes.</span><span class="l-hi">इस मांगलिक बेला पर पधारकर वर–वधु को शुभाशीष प्रदान करें।</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="section countdown" aria-label="Countdown to the wedding">
+      <div class="wrap">
+        <p class="countdown__label"><span class="l-en">Counting down to the wedding</span><span class="l-hi">विवाह की ओर गिनती</span></p>
+        <div class="cd-grid" id="countdown" aria-live="polite">
+          <div class="cd-item"><span class="cd-num" id="cd-d">—</span><span class="cd-unit"><span class="l-en">Days</span><span class="l-hi">दिन</span></span></div>
+          <div class="cd-item"><span class="cd-num" id="cd-h">—</span><span class="cd-unit"><span class="l-en">Hours</span><span class="l-hi">घंटे</span></span></div>
+          <div class="cd-item"><span class="cd-num" id="cd-m">—</span><span class="cd-unit"><span class="l-en">Minutes</span><span class="l-hi">मिनट</span></span></div>
+          <div class="cd-item"><span class="cd-num" id="cd-s">—</span><span class="cd-unit"><span class="l-en">Seconds</span><span class="l-hi">सेकंड</span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RITUALS / SCHEDULE -->
+    <section class="section schedule" id="rituals">
+      <div class="wrap">
+        <p class="eyebrow"><span class="l-en">Mānglik Palon kā Safar</span><span class="l-hi">मांगलिक पलों का सफर</span></p>
+        <h2 class="sec-title"><span class="l-en">Journey of auspicious moments</span><span class="l-hi">उत्सव के मंगल क्षण</span></h2>
+        <img class="divider" src="assets/divider.svg" alt="">
+
+        <div class="timeline">
+          <div class="day"><span><span class="l-en">Sunday · 17 January</span><span class="l-hi">रविवार · 17 जनवरी</span></span></div>
+
+          <div class="tl-item reveal">
+            <div class="ev">
+              <div class="ev__icon"><img src="kalash-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">Mataji Pujan</span><span class="l-hi">श्री माताजी पूजन</span></div>
+              <div class="ev__time"><span class="l-en">10:00 AM · At residence</span><span class="l-hi">प्रातः 10 बजे · निज निवास</span></div>
+            </div>
+          </div>
+
+          <div class="day"><span><span class="l-en">Monday · 18 January</span><span class="l-hi">सोमवार · 18 जनवरी</span></span></div>
+
+          <div class="tl-item reveal">
+            <div class="ev">
+              <div class="ev__icon"><img src="puja-thali-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">Ganesh Pujan</span><span class="l-hi">श्री गणेश पूजन</span></div>
+              <div class="ev__time"><span class="l-en">9:00 AM</span><span class="l-hi">प्रातः 9 बजे</span></div>
+            </div>
+          </div>
+          <div class="tl-item reveal">
+            <div class="ev">
+              <div class="ev__icon"><img src="haldi-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">Haldi</span><span class="l-hi">हल्दी</span></div>
+              <div class="ev__time"><span class="l-en">11:30 AM</span><span class="l-hi">प्रातः 11:30 बजे</span></div>
+            </div>
+          </div>
+          <div class="tl-item reveal">
+            <div class="ev">
+              <div class="ev__icon"><img src="kalash-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">Tilak</span><span class="l-hi">तिलक चढ़ी</span></div>
+              <div class="ev__time"><span class="l-en">2:00 PM</span><span class="l-hi">दोपहर 2 बजे</span></div>
+            </div>
+          </div>
+          <div class="tl-item reveal">
+            <div class="ev">
+              <div class="ev__icon"><img src="puja-thali-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">Mayra</span><span class="l-hi">मायरा</span></div>
+              <div class="ev__time"><span class="l-en">3:00 PM</span><span class="l-hi">दोपहर 3 बजे</span></div>
+            </div>
+          </div>
+          <div class="tl-item reveal">
+            <div class="ev">
+              <div class="ev__icon"><img src="dhol-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">DJ Night</span><span class="l-hi">डीजे नाईट</span></div>
+              <div class="ev__time"><span class="l-en">7:00 PM</span><span class="l-hi">शाम 7:00 बजे</span></div>
+            </div>
+          </div>
+
+          <div class="day"><span><span class="l-en">Tuesday · 19 January</span><span class="l-hi">मंगलवार · 19 जनवरी</span></span></div>
+
+          <div class="tl-item reveal">
+            <div class="ev">
+              <div class="ev__icon"><img src="dhol-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">Baraat Welcome</span><span class="l-hi">बारात स्वागत</span></div>
+              <div class="ev__time"><span class="l-en">11:30 AM</span><span class="l-hi">प्रातः 11:30 बजे</span></div>
+            </div>
+          </div>
+          <div class="tl-item reveal">
+            <div class="ev ev--star">
+              <div class="ev__icon"><img src="mandap-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">Paanigrahan Sanskar</span><span class="l-hi">पाणिग्रहण संस्कार</span></div>
+              <div class="ev__time"><span class="l-en">Afternoon · The wedding</span><span class="l-hi">दोपहर में · विवाह</span></div>
+            </div>
+          </div>
+          <div class="tl-item reveal">
+            <div class="ev ev--star">
+              <div class="ev__icon"><img src="puja-thali-illustration.svg" alt=""></div>
+              <div class="ev__name"><span class="l-en">Blessings &amp; Feast</span><span class="l-hi">आशीर्वाद एवं स्वरुचि भोज</span></div>
+              <div class="ev__time"><span class="l-en">From 11:30 AM, till you arrive</span><span class="l-hi">प्रातः 11:30 बजे से आपके आगमन तक</span></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="venue-line">
+          <span class="l-en">Wedding venue:</span><span class="l-hi">विवाह स्थल:</span>
+          <b><span class="l-en">Mahavir Bagh, Indore (M.P.)</span><span class="l-hi">महावीर बाग, इंदौर (म.प्र.)</span></b>
+        </p>
+      </div>
+    </section>
+
+    <!-- FAMILIES / BLESSINGS -->
+    <section class="section families" id="families">
+      <div class="wrap">
+        <p class="eyebrow"><span class="l-en">With love &amp; blessings</span><span class="l-hi">सप्रेम आशीर्वाद सहित</span></p>
+        <h2 class="sec-title"><span class="l-en">Two families, one celebration</span><span class="l-hi">दो परिवार, एक उत्सव</span></h2>
+        <img class="divider" src="assets/divider.svg" alt="">
+
+        <div class="bless-grid">
+          <div class="bless reveal">
+            <div class="bless__cat"><span class="l-en">Vinīt</span><span class="l-hi">विनीत</span></div>
+            <span class="bless__gloss"><span class="l-en">Humbly, the hosts</span><span class="l-hi">सादर निमंत्रक</span></span>
+            <p><span class="l-en">Smt. Jwalabai Mogara<br>Rajendra &amp; Smt. Sunita Mogara</span><span class="l-hi">श्रीमती ज्वालाबाई मोगरा<br>राजेन्द्र &amp; सौ. सुनीता मोगरा</span></p>
+          </div>
+          <div class="bless reveal">
+            <div class="bless__cat"><span class="l-en">Divya Āshīsh</span><span class="l-hi">दिव्य आशीष</span></div>
+            <span class="bless__gloss"><span class="l-en">In loving memory</span><span class="l-hi">स्मृति शेष</span></span>
+            <p><span class="l-en">Late Shri Manaklal ji Mogara</span><span class="l-hi">स्व. श्री माणकलाल जी मोगरा</span></p>
+          </div>
+          <div class="bless reveal">
+            <div class="bless__cat"><span class="l-en">Vishesh Āgrah</span><span class="l-hi">विशेष आग्रह</span></div>
+            <span class="bless__gloss"><span class="l-en">With special warmth</span><span class="l-hi">विशेष स्नेह</span></span>
+            <p><span class="l-en">Bhavesh Mogara · Muskan Mogara</span><span class="l-hi">भावेश मोगरा · मुस्कान मोगरा</span></p>
+          </div>
+
+          <div class="bless reveal">
+            <div class="bless__cat"><span class="l-en">Uttarkānkshī</span><span class="l-hi">उत्तरकांक्षी</span></div>
+            <span class="bless__gloss"><span class="l-en">Eagerly awaiting you</span><span class="l-hi">आपकी प्रतीक्षा में</span></span>
+            <p><span class="l-en">Premkumar – Late Smt. Shantabai · Mukesh Kumar – Smt. Rajkumari · Gautam Kumar – Smt. Manju · Pritam Mogara · Manoj – Smt. Pinky · Lokesh – Smt. Divya · Kanishk – Smt. Neha · Vidit, Aastha, Saloni, Saumya <span class="muted">&amp; the entire Mogara family</span></span><span class="l-hi">प्रेमकुमार – स्व. श्रीमती शांताबाई · मुकेश कुमार – सौ. राजकुमारी · गौतम कुमार – सौ. मंजु · प्रीतम मोगरा · मनोज – सौ. पिंकी · लोकेश – सौ. दिव्या · कनिष्क – सौ. नेहा · विदित, आस्था, सलोनी, सौम्या <span class="muted">एवं समस्त मोगरा परिवार</span></span></p>
+          </div>
+          <div class="bless reveal">
+            <div class="bless__cat"><span class="l-en">Darshanābhilāshī</span><span class="l-hi">दर्शनाभिलाषी</span></div>
+            <span class="bless__gloss"><span class="l-en">Longing to see you</span><span class="l-hi">दर्शन के अभिलाषी</span></span>
+            <p><span class="l-en">Sujanmal ji Mogara · Samarthmal ji Mogara · Amritlal ji Mogara · Narendra ji Mogara · Sheetal ji Mogara</span><span class="l-hi">सुजानमल जी मोगरा · समरथमल जी मोगरा · अमृतलाल जी मोगरा · नरेन्द्र जी मोगरा · शीतल जी मोगरा</span></p>
+          </div>
+
+          <div class="bless bless--wide reveal">
+            <div class="bless__cat"><span class="l-en">Swāgatātur</span><span class="l-hi">स्वागतातुर</span></div>
+            <span class="bless__gloss"><span class="l-en">Waiting to welcome you</span><span class="l-hi">स्वागत हेतु आतुर</span></span>
+            <p><span class="l-en">Smt. Dallu Bai – Late Shri Roopchand ji Chandragautriya, Runija · Smt. Ramlabai – Shri Babulal ji Munat, Ratlam · Smt. Chandanbala – Shri Lekhraj ji Kataria, Dag · Smt. Anita – Shri Mahesh ji Chaudhary, Agar · Smt. Rashmi – Shri Sandeep ji Mehta, Bengaluru</span><span class="l-hi">श्रीमती दल्लु बाई – स्व. श्री रूपचंद जी चन्द्रगौत्रीय, रूनिजा · सौ. रमलाबाई – श्री बाबुलाल जी मुणत, रतलाम · सौ. चन्दनबाला – श्री लेखराज जी कटारिया, डग · सौ. अनिता – श्री महेश जी चौधरी, आगर · सौ. रश्मी – श्री संदीप जी मेहता, बेंगलोर</span></p>
+          </div>
+
+          <div class="bless reveal">
+            <div class="bless__cat"><span class="l-en">Nanihāl Paksh</span><span class="l-hi">ननिहाल पक्ष</span></div>
+            <span class="bless__gloss"><span class="l-en">The maternal family</span><span class="l-hi">मामा पक्ष</span></span>
+            <p><span class="l-en">Late Shri Shankarlal ji, Late Shri Fatehlal ji, Ashok ji, Suresh ji, Ramesh ji, Rakesh ji <span class="muted">&amp; the entire Jain family — Hannikheda-wale, Chaumehla (Raj.)</span></span><span class="l-hi">स्व. श्री शंकरलाल जी, स्व. श्री फतेहलाल जी, अशोक जी, सुरेश जी, रमेश जी, राकेश जी <span class="muted">एवं समस्त जैन परिवार — हन्नीखेड़ा वाले, चौमेहला (राज.)</span></span></p>
+          </div>
+          <div class="bless reveal">
+            <div class="bless__cat"><span class="l-en">Chahal-Pahal</span><span class="l-hi">चहल-पहल</span></div>
+            <span class="bless__gloss"><span class="l-en">The little ones</span><span class="l-hi">नन्हे-मुन्ने</span></span>
+            <p><span class="l-en">Sayam · Sarthak · Garvit · Mokshit · Prashvi</span><span class="l-hi">सयंम · सार्थक · गर्वीत · मोक्षित · प्राश्वी</span></p>
+          </div>
+
+          <div class="bless bless--wide reveal">
+            <div class="bless__cat"><span class="l-en">The Baraat</span><span class="l-hi">बारात</span></div>
+            <span class="bless__gloss"><span class="l-en">The groom's procession</span><span class="l-hi">वर पक्ष</span></span>
+            <p><span class="l-en">Shah ji Shriman Madanlal ji, Rajmal ji, Lekhraj ji, Saubhagmal ji, Dilip ji &amp; the entire Kataria family (Dag-wale) will arrive from Indore on Tuesday, 19 January 2027.</span><span class="l-hi">शाह जी श्रीमान मदनलाल जी, राजमल जी, लेखराज जी, सौभागमल जी, दिलीप जी एवं समस्त कटारिया परिवार (डग वाले) इंदौर से दि. 19 जनवरी 2027, मंगलवार को पधारेंगे।</span></p>
+          </div>
+        </div>
+
+        <p class="quote l-en reveal">“Your presence and blessings are the most precious gift we could receive.”</p>
+        <p class="quote deva l-hi reveal">“आपकी उपस्थिति और आशीर्वाद ही हमारे लिए सबसे अनमोल उपहार है।”</p>
+        <p class="quote-by"><span class="l-en">— The Mogara &amp; Kataria families</span><span class="l-hi">— मोगरा एवं कटारिया परिवार</span></p>
+      </div>
+    </section>
+
+    <!-- VENUE -->
+    <section class="section venue" id="venue">
+      <div class="wrap">
+        <p class="eyebrow divider--light" style="color:var(--gold-light)"><span class="l-en">Join us at</span><span class="l-hi">आपका स्वागत है</span></p>
+        <h2 class="sec-title"><span class="l-en">The Venue</span><span class="l-hi">कार्यक्रम स्थल</span></h2>
+        <p class="venue__name"><span class="l-en">Mahavir Bagh</span><span class="l-hi">महावीर बाग</span></p>
+        <p class="venue__addr"><span class="l-en">Indore, Madhya Pradesh</span><span class="l-hi">इंदौर, मध्य प्रदेश</span></p>
+        <div class="venue__actions">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mahavir+Bagh+Indore+Madhya+Pradesh" target="_blank" rel="noopener"><span class="l-en">Open in Maps</span><span class="l-hi">मैप में खोलें</span></a>
+          <button class="btn btn--ghost" id="shareBtn" type="button"><span class="l-en">Share invitation</span><span class="l-hi">निमंत्रण साझा करें</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <img class="emblem" src="assets/jain-emblem.svg" alt="">
+    <h3><span class="l-en">With the blessings of Lord Mahavira</span><span class="l-hi">श्री महावीर के आशीर्वाद सहित</span></h3>
+
+    <div class="foot-block">
+      <div class="lab"><span class="l-en">From</span><span class="l-hi">प्रेषक</span></div>
+      <p><span class="l-en">Smt. Jwalabai – Late Shri Manaklal ji Mogara · Rajendra – Smt. Sunita Mogara<br>Jawahar Marg, Shamgarh (M.P.)</span><span class="l-hi">श्रीमती ज्वालाबाई – स्व. श्री माणकलाल जी मोगरा · राजेन्द्र – सौ. सुनीता मोगरा<br>जवाहर मार्ग, शामगढ़ (म.प्र.)</span></p>
+    </div>
+
+    <div class="foot-block">
+      <div class="lab"><span class="l-en">Pratishthān</span><span class="l-hi">प्रतिष्ठान</span></div>
+      <p><span class="l-en">Jain Traders, Shamgarh · Jain Tiffin Center, Shamgarh · Siddh Shri General Stores, Iklera · Kalash Enterprises, Agar Malwa</span><span class="l-hi">जैन ट्रेडर्स, शामगढ़ · जैन टिफिन सेन्टर, शामगढ़ · सिद्ध श्री जनरल स्टोर्स, इकलेरा · कलश इंटरप्राईजेस, आगर मालवा</span></p>
+    </div>
+
+    <p class="fine"><span class="l-en">With love, the Mogara &amp; Kataria families · 19 January 2027</span><span class="l-hi">सप्रेम, मोगरा एवं कटारिया परिवार · 19 जनवरी 2027</span></p>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+
+      /* ---- language toggle ---- */
+      var KEY = "patrika-lang";
+      try {
+        var saved = localStorage.getItem(KEY);
+        if (saved === "en" || saved === "hi") { root.setAttribute("data-lang", saved); root.setAttribute("lang", saved); }
+      } catch (e) {}
+      document.getElementById("langToggle").addEventListener("click", function () {
+        var next = root.getAttribute("data-lang") === "hi" ? "en" : "hi";
+        root.setAttribute("data-lang", next);
+        root.setAttribute("lang", next);
+        try { localStorage.setItem(KEY, next); } catch (e) {}
+      });
+
+      /* ---- countdown ---- */
+      var target = new Date(2027, 0, 19, 11, 30, 0).getTime();
+      var f = { d: document.getElementById("cd-d"), h: document.getElementById("cd-h"), m: document.getElementById("cd-m"), s: document.getElementById("cd-s") };
+      function pad(n) { return (n < 10 ? "0" : "") + n; }
+      function tick() {
+        var left = Math.max(0, target - Date.now());
+        var s = Math.floor(left / 1000);
+        f.d.textContent = Math.floor(s / 86400);
+        f.h.textContent = pad(Math.floor((s % 86400) / 3600));
+        f.m.textContent = pad(Math.floor((s % 3600) / 60));
+        f.s.textContent = pad(s % 60);
+      }
+      tick(); setInterval(tick, 1000);
+
+      /* ---- reveal on scroll ---- */
+      var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var items = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window && !reduce) {
+        var io = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); obs.unobserve(en.target); } });
+        }, { threshold: 0.14 });
+        items.forEach(function (el) { io.observe(el); });
+      } else {
+        items.forEach(function (el) { el.classList.add("in"); });
+      }
+
+      /* ---- save the date (.ics) ---- */
+      document.getElementById("saveDate").addEventListener("click", function () {
+        var ics = [
+          "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Patrika//Sakshi and Harsh//EN",
+          "BEGIN:VEVENT", "UID:sakshi-harsh-20270119@patrika", "DTSTAMP:20261217T000000Z",
+          "DTSTART:20270119T060000Z", "DTEND:20270119T120000Z",
+          "SUMMARY:Sakshi & Harsh — Wedding", "LOCATION:Mahavir Bagh, Indore, Madhya Pradesh",
+          "DESCRIPTION:You are warmly invited to the wedding of Sakshi and Harsh.",
+          "END:VEVENT", "END:VCALENDAR"
+        ].join("\r\n");
+        var url = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
+        var a = document.createElement("a");
+        a.href = url; a.download = "sakshi-harsh-wedding.ics";
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      });
+
+      /* ---- share ---- */
+      var shareBtn = document.getElementById("shareBtn");
+      shareBtn.addEventListener("click", function () {
+        var data = { title: "Sakshi & Harsh — Wedding", text: "You are invited to the wedding of Sakshi & Harsh, 19 January 2027, Mahavir Bagh, Indore.", url: location.href };
+        if (navigator.share) {
+          navigator.share(data).catch(function () {});
+        } else if (navigator.clipboard) {
+          navigator.clipboard.writeText(location.href).then(function () {
+            var en = shareBtn.querySelector(".l-en"), hi = shareBtn.querySelector(".l-hi");
+            var oe = en.textContent, oh = hi.textContent;
+            en.textContent = "Link copied ✓"; hi.textContent = "लिंक कॉपी हुआ ✓";
+            setTimeout(function () { en.textContent = oe; hi.textContent = oh; }, 2000);
+          });
+        }
+      });
+    }());
+  </script>
+</body>
+</html>

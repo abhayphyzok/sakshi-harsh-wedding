@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" role="img" aria-label="Jain Ahimsa emblem: an open hand with a wheel, symbolising non-violence">
+  <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="80" cy="80" r="58" stroke-width="1.4" opacity="0.5"/>
+    <path d="M30 70c-6-12-6-24 0-34M130 70c6-12 6-24 0-34" stroke-width="1.3" opacity="0.6"/>
+    <path d="M44 34c8-6 18-9 36-9s28 3 36 9" stroke-width="1.3" opacity="0.6"/>
+    <!-- palm outline -->
+    <path d="M58 132V86c0-4-6-4-6 0v12c0 3-5 3-5 0V74c0-16 10-30 10-44 0-6 8-6 8 0v30M63 60V40c0-6 8-6 8 0v22M71 62V44c0-6 8-6 8 0v20M79 64V50c0-6 8-6 8 0v22c0 20-8 30-8 40v20" stroke-width="2"/>
+    <path d="M55 132h34" stroke-width="2"/>
+    <!-- wheel of ahimsa -->
+    <circle cx="66" cy="92" r="15" stroke-width="2"/>
+    <circle cx="66" cy="92" r="4.5" stroke-width="2"/>
+    <g stroke-width="1.4">
+      <path d="M66 77v7M66 100v7M51 92h7M74 92h7M55.4 81.4l5 5M71.6 97.6l5 5M76.6 81.4l-5 5M60.4 97.6l-5 5"/>
+    </g>
+  </g>
+</svg>

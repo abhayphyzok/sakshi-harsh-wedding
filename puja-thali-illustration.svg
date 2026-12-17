@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" fill="none">
+  <defs>
+    <linearGradient id="plate" x1="81" y1="89" x2="276" y2="171" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5d993"/>
+      <stop offset="1" stop-color="#bd7946"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="180" cy="188" rx="125" ry="16" fill="#72363a" opacity=".1"/>
+  <path d="M72 149c8-43 50-68 108-68s100 25 108 68c-24 24-64 37-108 37s-84-13-108-37Z" fill="url(#plate)" stroke="#853a3d" stroke-width="5"/>
+  <ellipse cx="180" cy="145" rx="97" ry="37" fill="#fff1d2" stroke="#a84f42" stroke-width="4"/>
+  <ellipse cx="180" cy="145" rx="79" ry="25" stroke="#dfae61" stroke-width="3" stroke-dasharray="3 7"/>
+  <path d="M158 135c10-13 26-18 46-15 0 16-8 27-22 34-14-2-22-8-24-19Z" fill="#c45244" stroke="#8c3838" stroke-width="3"/>
+  <circle cx="180" cy="139" r="8" fill="#f0c66f" stroke="#8c3838" stroke-width="2"/>
+  <g fill="#e6c269" stroke="#9b4b42" stroke-width="2">
+    <circle cx="123" cy="143" r="4"/><circle cx="237" cy="143" r="4"/><circle cx="151" cy="161" r="4"/><circle cx="209" cy="161" r="4"/>
+  </g>
+  <path d="M138 71c-7-13-5-25 5-35 12 8 17 20 15 34-6 7-12 7-20 1Zm83-1c7-13 5-25-5-35-12 8-17 20-15 34 6 7 12 7 20 1Z" fill="#7e8d5c" stroke="#526348" stroke-width="3"/>
+  <path d="M157 79c2-15 10-26 23-33 13 7 21 18 23 33-14 9-32 9-46 0Z" fill="#e9b65b" stroke="#8f493d" stroke-width="4"/>
+  <path d="M180 64c-12-17-10-33 0-48 12 15 13 31 0 48Z" fill="#e98a4a" stroke="#914239" stroke-width="3"/>
+  <path d="M164 81c-15-9-20-20-18-32 16 6 25 16 27 30m20 2c15-9 20-20 18-32-16 6-25 16-27 30" fill="#708551" stroke="#526348" stroke-width="3"/>
+  <path d="M81 160c21 17 54 26 99 26s78-9 99-26" stroke="#ffe5aa" stroke-width="3"/>
+  <g fill="#d55c4a">
+    <circle cx="95" cy="90" r="6"/><circle cx="109" cy="78" r="5"/><circle cx="265" cy="87" r="6"/><circle cx="251" cy="75" r="5"/>
+  </g>
+  <g fill="#d5aa64">
+    <path d="m66 60 4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10Zm227 74 3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Z"/>
+    <circle cx="125" cy="48" r="3"/><circle cx="244" cy="44" r="3"/>
+  </g>
+</svg>

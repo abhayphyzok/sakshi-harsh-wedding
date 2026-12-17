@@ -1,0 +1,11 @@
+# Source scans of the physical card — kept local only (contain private phone numbers)
+WhatsApp Image*.jpeg
+WhatsApp Image*.jpg
+*.psd
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
