@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 460" fill="none" role="img" aria-label="Watercolour floral spray">
+  <defs>
+    <radialGradient id="fc-roseP" cx="42%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#f7e1da"/><stop offset="45%" stop-color="#e0a99d"/><stop offset="100%" stop-color="#c06f64"/>
+    </radialGradient>
+    <radialGradient id="fc-roseD" cx="42%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#f0c7bf"/><stop offset="48%" stop-color="#cc7169"/><stop offset="100%" stop-color="#a23f41"/>
+    </radialGradient>
+    <radialGradient id="fc-mari" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ffe6a3"/><stop offset="42%" stop-color="#f4b24a"/><stop offset="100%" stop-color="#dc7f1e"/>
+    </radialGradient>
+    <linearGradient id="fc-leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a9ba70"/><stop offset="100%" stop-color="#5a7638"/>
+    </linearGradient>
+    <linearGradient id="fc-leafD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8aa05a"/><stop offset="100%" stop-color="#45602e"/>
+    </linearGradient>
+    <filter id="fc-wc" x="-35%" y="-35%" width="170%" height="170%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="4" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="15" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="fc-wc2" x="-35%" y="-35%" width="170%" height="170%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="20" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <ellipse id="fc-petalM" cx="0" cy="-30" rx="9" ry="19" fill="url(#fc-mari)"/>
+    <ellipse id="fc-petalMi" cx="0" cy="-17" rx="6" ry="12" fill="url(#fc-mari)"/>
+    <ellipse id="fc-rpL" cx="0" cy="-26" rx="15" ry="24" fill="url(#fc-roseP)"/>
+    <ellipse id="fc-rpM" cx="0" cy="-15" rx="12" ry="17" fill="url(#fc-roseP)"/>
+    <path id="fc-leafShape" d="M0 0C14 -10 16 -34 0 -52C-16 -34 -14 -10 0 0Z"/>
+  </defs>
+
+  <!-- trailing leaves (back layer) -->
+  <g filter="url(#fc-wc2)" opacity="0.95">
+    <use href="#fc-leafShape" fill="url(#fc-leafD)" transform="translate(300 300) rotate(35) scale(1.3)"/>
+    <use href="#fc-leafShape" fill="url(#fc-leaf)" transform="translate(250 60) rotate(-20) scale(1.1)"/>
+    <use href="#fc-leafShape" fill="url(#fc-leafD)" transform="translate(60 250) rotate(120) scale(1.2)"/>
+    <use href="#fc-leafShape" fill="url(#fc-leaf)" transform="translate(360 180) rotate(70) scale(1)"/>
+    <use href="#fc-leafShape" fill="url(#fc-leafD)" transform="translate(150 350) rotate(160) scale(1.1)"/>
+    <use href="#fc-leafShape" fill="url(#fc-leaf)" transform="translate(120 120) rotate(210) scale(.95)"/>
+  </g>
+
+  <!-- marigold (top-right of cluster) -->
+  <g filter="url(#fc-wc)" transform="translate(300 120)">
+    <g>
+      <use href="#fc-petalM" transform="rotate(0)"/><use href="#fc-petalM" transform="rotate(30)"/><use href="#fc-petalM" transform="rotate(60)"/>
+      <use href="#fc-petalM" transform="rotate(90)"/><use href="#fc-petalM" transform="rotate(120)"/><use href="#fc-petalM" transform="rotate(150)"/>
+      <use href="#fc-petalM" transform="rotate(180)"/><use href="#fc-petalM" transform="rotate(210)"/><use href="#fc-petalM" transform="rotate(240)"/>
+      <use href="#fc-petalM" transform="rotate(270)"/><use href="#fc-petalM" transform="rotate(300)"/><use href="#fc-petalM" transform="rotate(330)"/>
+    </g>
+    <g>
+      <use href="#fc-petalMi" transform="rotate(15)"/><use href="#fc-petalMi" transform="rotate(55)"/><use href="#fc-petalMi" transform="rotate(95)"/>
+      <use href="#fc-petalMi" transform="rotate(135)"/><use href="#fc-petalMi" transform="rotate(175)"/><use href="#fc-petalMi" transform="rotate(215)"/>
+      <use href="#fc-petalMi" transform="rotate(255)"/><use href="#fc-petalMi" transform="rotate(295)"/><use href="#fc-petalMi" transform="rotate(335)"/>
+    </g>
+    <circle r="11" fill="#c96c16"/>
+    <g fill="#8f4a0e"><circle cx="0" cy="-3" r="2"/><circle cx="4" cy="3" r="2"/><circle cx="-4" cy="3" r="2"/></g>
+  </g>
+
+  <!-- big dusty rose (centre) -->
+  <g filter="url(#fc-wc)" transform="translate(165 170)">
+    <circle r="46" fill="url(#fc-roseP)" opacity="0.5"/>
+    <g>
+      <use href="#fc-rpL" transform="rotate(0)"/><use href="#fc-rpL" transform="rotate(72)"/><use href="#fc-rpL" transform="rotate(144)"/>
+      <use href="#fc-rpL" transform="rotate(216)"/><use href="#fc-rpL" transform="rotate(288)"/>
+    </g>
+    <g transform="rotate(36)">
+      <use href="#fc-rpM" transform="rotate(0)"/><use href="#fc-rpM" transform="rotate(72)"/><use href="#fc-rpM" transform="rotate(144)"/>
+      <use href="#fc-rpM" transform="rotate(216)"/><use href="#fc-rpM" transform="rotate(288)"/>
+    </g>
+    <circle r="10" fill="#b5675c"/>
+    <path d="M-6 -2C-2 -8 2 -8 6 -2M-6 4C-2 -1 2 -1 6 4" stroke="#8f4a43" stroke-width="2" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- deep rose (lower-left) -->
+  <g filter="url(#fc-wc)" transform="translate(95 290) scale(.8)">
+    <g>
+      <use href="#fc-rpL" fill="url(#fc-roseD)" transform="rotate(0)"/><use href="#fc-rpL" fill="url(#fc-roseD)" transform="rotate(72)"/>
+      <use href="#fc-rpL" fill="url(#fc-roseD)" transform="rotate(144)"/><use href="#fc-rpL" fill="url(#fc-roseD)" transform="rotate(216)"/>
+      <use href="#fc-rpL" fill="url(#fc-roseD)" transform="rotate(288)"/>
+    </g>
+    <g transform="rotate(36)">
+      <use href="#fc-rpM" fill="url(#fc-roseD)" transform="rotate(0)"/><use href="#fc-rpM" fill="url(#fc-roseD)" transform="rotate(72)"/>
+      <use href="#fc-rpM" fill="url(#fc-roseD)" transform="rotate(144)"/><use href="#fc-rpM" fill="url(#fc-roseD)" transform="rotate(216)"/>
+      <use href="#fc-rpM" fill="url(#fc-roseD)" transform="rotate(288)"/>
+    </g>
+    <circle r="10" fill="#9c3b3d"/>
+  </g>
+
+  <!-- small marigold bud -->
+  <g filter="url(#fc-wc)" transform="translate(235 235) scale(.55)">
+    <use href="#fc-petalM" transform="rotate(0)"/><use href="#fc-petalM" transform="rotate(45)"/><use href="#fc-petalM" transform="rotate(90)"/>
+    <use href="#fc-petalM" transform="rotate(135)"/><use href="#fc-petalM" transform="rotate(180)"/><use href="#fc-petalM" transform="rotate(225)"/>
+    <use href="#fc-petalM" transform="rotate(270)"/><use href="#fc-petalM" transform="rotate(315)"/>
+    <circle r="10" fill="#c96c16"/>
+  </g>
+
+  <!-- gold paisley accents + buds -->
+  <g stroke="#b88a3e" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M330 300c22 4 34 20 30 42-16 2-30-6-34-22-3-12 4-20 4-20Z"/>
+    <path d="M338 318c8 2 13 9 13 18" />
+    <path d="M70 110c-18-6-33 2-40 20 14 10 31 7 40-6 6-9 0-14 0-14Z"/>
+  </g>
+  <g fill="#d9a24a" opacity="0.85">
+    <circle cx="360" cy="360" r="3"/><circle cx="372" cy="348" r="2"/><circle cx="55" cy="95" r="3"/><circle cx="43" cy="110" r="2"/>
+    <circle cx="300" cy="210" r="2.5"/><circle cx="130" cy="95" r="2.5"/>
+  </g>
+</svg>
